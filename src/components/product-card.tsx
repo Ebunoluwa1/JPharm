@@ -76,10 +76,10 @@ export function ProductCard({
                 </div>
                 {/* Price */}
                 <div className="flex items-center gap-2 mb-4">
-                    <span className="font-bold text-lg">${price}</span>
+                    <span className="font-bold text-lg">₦{price}</span>
                     {originalPrice && (
                         <span className="text-sm text-muted-foreground line-through">
-                            ${originalPrice}
+                            ₦{originalPrice}
                         </span>
                     )}
                 </div>
